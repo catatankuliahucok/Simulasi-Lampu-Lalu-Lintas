@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi Lampu Lalu Lintas 3D & Serial Port",
+  "description": "Simulasi Lampu Lalu Lintas 3D menggunakan BabylonJS dengan dukungan Web Serial API (Arduino/ESP32) dan Terminal Serial Virtual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
